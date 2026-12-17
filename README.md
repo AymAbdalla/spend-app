@@ -8,7 +8,7 @@ type what you just spent, tap Save. Everything stays on the phone.
 <table>
   <tr>
     <td><img src="docs/images/dashboard.png" width="200" alt="Dashboard: today's total, this week and this month, and the start of recent purchases"></td>
-    <td><img src="docs/images/quick-entry.png" width="200" alt="Quick Entry: amount, merchant or description, category, spending type, notes and date"></td>
+    <td><img src="docs/images/quick-entry.png" width="200" alt="Quick Entry as it opens: the cursor in the amount field and the keypad up, with merchant or description, category and spending type above it"></td>
     <td><img src="docs/images/dashboard-breakdown.png" width="200" alt="Dashboard scrolled to the end: the last recent purchase, then this month by category and by intention"></td>
     <td><img src="docs/images/dashboard-recent-purchases.png" width="200" alt="Dashboard recent purchases: five purchases with amount, category, type and time"></td>
   </tr>
